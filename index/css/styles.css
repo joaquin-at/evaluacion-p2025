@@ -12,11 +12,68 @@ html {
 
 body {
   font-size: 1.6rem;
+  background-image: url("../img/background.jpg");
+  background-attachment: scroll;
+  background-attachment: fixed;
+
 }
 
 img {
   max-width: 100%;
 }
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+}
+
+.nav-items{
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.nav-items li{
+  display: flex;
+  list-style: none;
+  color: white;
+}
+
+.Productos{
+  display: flex;
+  background-color: #fff;
+}
+
+.h2{
+  justify-content: center;
+  text-decoration: dashed;
+}
+.card{
+  display: flex;
+  flex-direction: row;
+}
+
+.card-img{
+  width: 30rem;
+  object-fit: cover;
+}
+
+.card-descrip{
+  flex-basis: 75%;
+}
+
+.aside{
+  background-color: #fff;
+}
+
+
+
+
+
+
+
+
 
 
 
