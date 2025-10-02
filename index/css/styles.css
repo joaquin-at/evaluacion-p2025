@@ -1,0 +1,160 @@
+/* apply a natural box layout model to all elements, but allowing components to change */
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  font-size: 1.6rem;
+  background-image: url("../img/background.jpg");
+  background-attachment: scroll;
+  background-attachment: fixed;
+  background-position: center;
+  font-family: 'Coming Soon';
+}
+
+img {
+  max-width: 100%;
+}
+
+.container{
+    width: 120rem;
+    margin: 0 auto;
+}
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+}
+
+.nav-items{
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.nav-items li{
+  display: flex;
+  list-style: none;
+  color: white;
+}
+
+.Productos{
+  display: flex;
+  background-color: #fff;
+}
+
+.h2{
+  justify-content: center;
+  text-decoration: dashed;
+}
+.card{
+  display: flex;
+  flex-direction: row;
+}
+
+.card-img{
+  width: 30rem;
+  object-fit: cover;
+}
+
+.card-descrip{
+  flex-basis: 75%;
+}
+
+.aside{
+  background-color: #fff;
+}
+
+.blog{
+  margin: 2rem auto;
+  background-color: #fff;
+  padding: 2rem;
+}
+
+.blog h2{
+  display: flex;
+  justify-content: center;
+}
+
+.cardBlog{
+  display: flex;
+  height: 40rem;
+  background-color: lightcyan;
+  border-radius: 9px;
+  margin: 2rem auto;
+}
+
+.blog-img{
+  width: 20%;
+}
+
+.contentBlog{
+  width: 80%;
+  padding: 4rem;
+}
+
+.sobreNosotros{
+  font-size: 1.6rem;
+  text-align: center;
+  background-color: #fff;
+  padding: 2rem 0;
+}
+
+.contacto{
+  background-color: #fff;
+  margin: 2rem auto;
+  padding: 2rem;
+}
+
+.contacto h2{
+  display: flex;
+  justify-content: center;
+}
+
+.contacto form{
+  display: flex;
+  max-width: 60rem;
+  margin: auto;
+  flex-direction: column;
+}
+
+.contacto label{
+  margin-top: 1rem;
+}
+
+.contacto input, .contacto textarea{
+  font-size: 1.6rem;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  border: 1px solid #ccc;
+}
+
+.contacto button{
+  margin-top: 1rem;
+  background-color: black;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+.contacto button:hover{
+  background-color: #333;
+}
+
+
+
+
+
+
+
+
+
+
